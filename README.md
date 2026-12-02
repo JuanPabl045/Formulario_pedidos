@@ -18,10 +18,7 @@ Un sistema web profesional diseñado para la gestión y realización de pedidos 
 
 ## ⚙️ Configuración y Despliegue
 
-1. Clonar el repositorio:
-   ```bash
-   git clone https://github.com/JuanPabl045/Formulario_pedidos.git
-   ```
+1. Hola
 2. **Configurar Firebase:**
    * Crea un proyecto en la [Consola de Firebase](https://console.firebase.google.com/).
    * Registra una nueva aplicación web en el proyecto.
